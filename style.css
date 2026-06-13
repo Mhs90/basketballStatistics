@@ -1,0 +1,76 @@
+:root {
+    --gradiant1: linear-gradient(#FF512F, #DD2476);
+    --gradiant2: radial-gradient(circle at center, rgb(201, 201, 46) 0%, rgb(255, 166, 0) 100%)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: var(--gradiant1);
+    height: auto;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.box {
+    background-image: var(--gradiant2);
+    width: 450px;
+    height: auto;
+    border-radius: 30px;
+    margin: auto;
+    text-align: center;
+}
+
+.h1 {
+    margin-top: 10%;
+    color: #DD2476;
+    font-weight: bolder;
+    text-align: center;
+}
+
+form {
+    margin-top: 15%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.btn {
+    all: unset;
+    cursor: pointer;
+    height: 30px;
+    width: 100px;
+    color: orange;
+    border-radius: 20px;
+    background-image: var(--gradiant1);
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+
+input {
+    width: 80px;
+    height: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: orange;
+    margin: 5%;
+}
+
+label {
+    color: #DD2476;
+}
+
+.box2{
+    all: unset;
+    width: 18%;
+    margin-left: 6%;
+    margin-bottom: 6%;
+    float: left;
+}
